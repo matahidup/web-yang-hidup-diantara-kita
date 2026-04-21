@@ -1,0 +1,103 @@
+/* Reset dasar */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Times New Roman', Times, serif, sans-serif,italic;
+  background-color: #f2f2f2;
+
+  /* agar kartu di tengah layar */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Kartu utama */
+.card {
+  background-color: rgba(219, 236, 249, 0.826);
+
+  /* Box Model */
+  padding: 20px;
+  margin: auto;
+
+  /* Desain */
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(180, 230, 227, 0.838);
+
+  /* Responsif */
+  max-width: 400px;
+  width: 90%;
+
+  /* Penyelaran teks */
+  text-align: center;
+}
+
+/* Foto profil */
+.card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* Daftar media sosial */
+.card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.card ul li {
+  margin: 5px 0;
+}
+
+/* Tombol */
+.card button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #add8c9;
+  color: rgb(0, 0, 0);
+  transition: 0.3;
+  cursor: pointer;
+}
+
+.card button.aktif {
+  background-color: coral;
+}
+
+.card button:hover {
+  background-color: #bb707086;
+}
+
+/* Styling Notiikasi Pop-up */
+#toast {
+ visibility: hidden;
+ min-width: 250px;
+ background-color: #333;
+ color: #ff0000;
+ text-align: center;
+ border-radius: 8px;
+ padding: 16px;
+ position: fixed;
+ z-index: 1;
+ left: 50%;
+ bottom: 30px;
+ transform: translateX(-50%);
+}
+
+#toast.show {
+ visibility: visible;
+ animation: fadein 0.5s, fadeout 0.5s 2.5s;
+}
+
+@keyframes fadein {
+ from { bottom: 0; opacity: 0; }
+ to { bottom: 30px; opacity: 1; }
+}
+
+@keyframes fadeout {
+ from { bottom: 30px; opacity: 1; }
+ to { bottom: 0; opacity: 0; }
+}
